@@ -1,4 +1,4 @@
-SNOW CHASE relevé 30/11/2026 03:30:54 | partie 1/14 | * = provisoire
+SNOW CHASE relevé 30/11/2026 03:37:41 | partie 1/14 | * = provisoire
 DailyActiveUsers [OneDay] 11-16=16 11-17=1 11-23=1 11-26=1 11-27=3 11-28=1
 MonthlyActiveUsers [OneDay] 11-16=3312 11-17=3309 11-23=55 11-26=41 11-27=43 11-28=43
 Visits [OneDay] 11-16=17 11-17=1 11-23=1 11-26=1 11-27=3 11-28=1
@@ -9,7 +9,7 @@ DauMauStickiness [OneDay] 11-16=0 11-17=0 11-23=0.02 11-26=0.02 11-27=0.07 11-28
 ForwardD1Retention [OneDay] 11-16=0 11-17=0 11-22=0 11-23=0 11-25=0 11-26=0 11-27=0
 ForwardD7Retention [OneDay] 11-16=0 11-17=0 11-19=0 11-20=0 11-21=0
 ForwardD30Retention [OneDay] aucune donnée
-SNOW CHASE relevé 30/11/2026 03:31:15 | partie 2/14 | * = provisoire
+SNOW CHASE relevé 30/11/2026 03:38:02 | partie 2/14 | * = provisoire
 UniqueUsersWithImpressions [OneDay] 11-16=494 11-17=103 11-18=82 11-19=73 11-20=82 11-21=89 11-22=55 11-23=48 11-24=76 11-25=44 11-26=4 11-27=147 11-28=86
 UniqueUsersWithClicks [OneDay] 11-16=13 11-17=2 11-18=2 11-19=0 11-20=2 11-21=1 11-22=1 11-23=2 11-24=2 11-25=0 11-26=0 11-27=4 11-28=4
 UniqueUsersWithPlaySessions [OneDay] 11-16=16 11-17=1 11-18=0 11-19=0 11-20=0 11-21=0 11-22=0 11-23=1 11-24=0 11-25=0 11-26=1 11-27=3 11-28=1
@@ -20,7 +20,7 @@ EndToEndCVR [OneDay] 11-16=0.02 11-17=0 11-18=0 11-19=0 11-20=0 11-21=0 11-22=0 
 QualifiedEndToEndCVR [OneDay] 11-16=0.01 11-17=0 11-18=0 11-19=0 11-20=0 11-21=0 11-22=0 11-23=0 11-24=0 11-25=0 11-26=0 11-27=0.01 11-28=0.01
 RFYPlayThroughRate [OneDay] 11-16=0.01 11-17=0 11-18=0 11-19=0 11-20=0 11-21=0 11-22=0 11-23=0 11-24=0 11-25=0 11-26=0 11-27=0.02 11-28=0
 RFYDuration0To60 [OneDay] 11-16=0.25 11-27=0.5
-SNOW CHASE relevé 30/11/2026 03:31:35 | partie 3/14 | * = provisoire
+SNOW CHASE relevé 30/11/2026 03:38:23 | partie 3/14 | * = provisoire
 RFYDuration61To180 [OneDay] 11-16=0.25 11-27=0
 RFYD1Playtime [OneDay] 11-16=3.36 11-27=3.28
 RFYD2To7Playtime [OneDay] 11-21=0 11-22=0
@@ -31,7 +31,7 @@ RFYD2To7CoplayDays [OneDay] 11-21=0 11-22=0
 RFYD1QualifiedPlaySessions [OneDay] 11-16=0.5 11-27=0.5
 RFYD1SpendDay [OneDay] 11-16=0 11-27=0
 DailyRevenue [OneDay] 11-16=0 11-17=0 11-23=0 11-26=0 11-27=0 11-28=0
-SNOW CHASE relevé 30/11/2026 03:31:56 | partie 4/14 | * = provisoire
+SNOW CHASE relevé 30/11/2026 03:38:43 | partie 4/14 | * = provisoire
 PayingUsers [OneDay] 11-16=0 11-17=0 11-23=0 11-26=0 11-27=0 11-28=0
 PayingUsersCVR [OneDay] 11-16=0 11-17=0 11-23=0 11-26=0 11-27=0 11-28=0
 AverageRevenuePerUser [OneDay] 11-16=0 11-17=0 11-23=0 11-26=0 11-27=0 11-28=0
@@ -42,7 +42,7 @@ ThumbnailAverageSessionLengthMinutes [OneDay] 11-16=2.92 11-17=0 11-18=0 11-19=0
 SessionDurationSecondsP10 [OneDay] ERR 2001 Query is not available for Universe with id 10767392366
 SessionDurationSecondsP50 [OneDay] ERR 2001 Query is not available for Universe with id 10767392366
 SessionDurationSecondsP90 [OneDay] ERR 2001 Query is not available for Universe with id 10767392366
-SNOW CHASE relevé 30/11/2026 03:32:17 | partie 5/14 | * = provisoire
+SNOW CHASE relevé 30/11/2026 03:39:03 | partie 5/14 | * = provisoire
 ClientCrashCount [OneDay] ERR 2001 Query is not available for Universe with id 10767392366
 ServerCrashCount [OneDay] aucune donnée
 UniqueUsersWithImpressions [OneDay par AcquisitionSource] HomeRecommendation=11-16=418 11-17=29 11-18=3 11-19=3 11-20=10 11-21=5 11-22=7 11-23=19 11-24=53 11-25=15 11-27=114 11-28=38 | ContinueToPlay=11-16=44 11-17=41 11-18=40 11-19=28 11-20=36 11-21=44 11-22=41 11-23=26 11-24=21 11-25=27 11-27=31 11-28=47 | Search=11-16=30 11-17=32 11-18=37 11-19=38 11-20=35 11-21=38 11-22=3 11-23=2 11-27=1 | Others=11-16=3 11-17=2 11-18=2 11-19=4 11-20=1 11-21=2 11-22=3 11-23=1 11-24=2 11-25=2 11-26=4 11-27=2 | Friends=11-16=7 | Moments=11-22=2 11-28=1
@@ -53,7 +53,7 @@ PeakConcurrentPlayers [OneHour] ERR 2001 Query is not available for Universe wit
 SessionDurationSecondsAvg [OneHour] ERR 2001 Query is not available for Universe with id 10767392366
 SessionDurationSecondsP50 [OneHour] ERR 2001 Query is not available for Universe with id 10767392366
 ClientCrashRate15m [OneHour] ERR 2001 Query is not available for Universe with id 10767392366
-SNOW CHASE relevé 30/11/2026 03:32:37 | partie 6/14 | * = provisoire
+SNOW CHASE relevé 30/11/2026 03:39:25 | partie 6/14 | * = provisoire
 ClientCrashCount [OneHour] ERR 2001 Query is not available for Universe with id 10767392366
 OomUnexpectedExits [OneHour] ERR 2001 Query is not available for Universe with id 10767392366
 ClientFpsAvg [OneHour] ERR 2001 Query is not available for Universe with id 10767392366
@@ -64,7 +64,7 @@ ServerFrameRateAvg [OneHour] ERR 2001 Query is not available for Universe with i
 ServerCrashCount [OneHour] aucune donnée
 DailyActiveUsers [None par Country] NL=2 | US=2 | BE=1 | CZ=1
 DailyActiveUsers [None par AgeGroupV2] Age21OrOver=5 | Age18AndOverToUnder21=1
-SNOW CHASE relevé 30/11/2026 03:32:58 | partie 7/14 | * = provisoire
+SNOW CHASE relevé 30/11/2026 03:39:46 | partie 7/14 | * = provisoire
 DailyActiveUsers [None par Gender] Male=4 | Unknown=1 | Female=1
 DailyActiveUsers [None par Platform] Computer=3 | Tablet=2 | Phone=1
 DailyActiveUsers [None par OperatingSystem] Windows=3 | iOS=2 | Android=1
@@ -75,7 +75,7 @@ DailyActiveUsers [None par UserO18Eligibility] OtherUsers=4 | EligibleO18Users=2
 DailyActiveUsers [None par UserSegmentationEngagementLevel] Low=6
 DailyActiveUsers [None par UserSegmentationAccountAge] AccountAge1To30Days=3 | AccountAge31To90Days=3
 DailyActiveUsers [None par UserSegmentationPayerStatus] NeverPayer=6
-SNOW CHASE relevé 30/11/2026 03:33:18 | partie 8/14 | * = provisoire
+SNOW CHASE relevé 30/11/2026 03:40:06 | partie 8/14 | * = provisoire
 Visits [None par Country] NL=2 | US=2 | BE=1 | CZ=1
 Visits [None par Platform] Computer=3 | Tablet=2 | Phone=1
 Visits [None par AgeGroupV2] Age21OrOver=5 | Age18AndOverToUnder21=1
@@ -86,7 +86,7 @@ AverageSessionLengthMinutes [None par Platform] Phone=10.45 | Tablet=3.28 | Comp
 AverageSessionLengthMinutes [None par Country] NL=8.39 | US=2.71 | CZ=0.37 | BE=0.18
 AverageSessionLengthMinutes [None par IsNewUser] Returning=5.33 | New=2.25
 AverageSessionLengthMinutes [None par Gender] Female=6.33 | Male=4.05 | Unknown=0.23
-SNOW CHASE relevé 30/11/2026 03:33:39 | partie 9/14 | * = provisoire
+SNOW CHASE relevé 30/11/2026 03:40:27 | partie 9/14 | * = provisoire
 AverageSessionLengthMinutes [None par OperatingSystem] Android=10.45 | iOS=3.28 | Windows=1.91
 AverageSessionLengthMinutes [None par Locale] en_us=5.58 | pt_br=0.23 | fr_fr=0.18
 AveragePlayTimeMinutesPerDAU [None par AgeGroupV2] Age21OrOver=4.51 | Age18AndOverToUnder21=0.18
@@ -97,7 +97,7 @@ TotalPlayTimeHours [None par Country] NL=0.28 | US=0.09 | CZ=0.01 | BE=0
 TotalPlayTimeHours [None par Platform] Phone=0.17 | Tablet=0.11 | Computer=0.1
 TotalPlayTimeHours [None par AgeGroupV2] Age21OrOver=0.38 | Age18AndOverToUnder21=0
 UniqueUsersWithImpressions [None par AcquisitionSource] HomeRecommendation=239 | ContinueToPlay=126 | Others=8 | Search=3 | Moments=1
-SNOW CHASE relevé 30/11/2026 03:33:59 | partie 10/14 | * = provisoire
+SNOW CHASE relevé 30/11/2026 03:40:47 | partie 10/14 | * = provisoire
 UniqueUsersWithImpressions [None par AgeGroupV2] Age21OrOver=182 | Age16AndOverToUnder18=120 | Age18AndOverToUnder21=87 | AgeUnchecked=1
 UniqueUsersWithImpressions [None par Gender] Male=223 | Female=134 | Unknown=33
 UniqueUsersWithImpressions [None par Platform] Phone=184 | Computer=112 | Tablet=82
@@ -108,7 +108,7 @@ UniqueUsersWithClicks [None par AgeGroupV2] Age21OrOver=7 | Age16AndOverToUnder1
 UniqueUsersWithClicks [None par Gender] Female=6 | Male=5 | Unknown=2
 UniqueUsersWithClicks [None par Platform] Phone=6 | Tablet=4 | Computer=2
 UniqueUsersWithPlaySessions [None par AcquisitionSource] Others=3 | HomeRecommendation=2 | ContinueToPlay=1 | Search=0 | Moments=0
-SNOW CHASE relevé 30/11/2026 03:34:20 | partie 11/14 | * = provisoire
+SNOW CHASE relevé 30/11/2026 03:41:08 | partie 11/14 | * = provisoire
 UniqueUsersWithPlaySessions [None par AgeGroupV2] Age21OrOver=5 | Age18AndOverToUnder21=1
 UniqueUsersWithPlaySessions [None par Gender] Male=4 | Unknown=1 | Female=1
 UniqueUsersWithPlaySessions [None par Platform] Computer=3 | Tablet=2 | Phone=1
@@ -119,7 +119,7 @@ QualifiedUniqueUsersWithPlaySessions [None par AcquisitionSource] HomeRecommenda
 QualifiedUniqueUsersWithPlaySessions [None par AgeGroupV2] Age21OrOver=3 | Age18AndOverToUnder21=0
 QualifiedUniqueUsersWithPlaySessions [None par Platform] Phone=1 | Tablet=1 | Computer=1
 QualifiedUniqueUsersWithPlaySessions [None par FunnelSource] RAQI_RESERVED_DIMENSION_VALUES_UNKNOWN=2 | Clicks=1 | RAQI_RESERVED_DIMENSION_VALUES_UNKNOWN=0
-SNOW CHASE relevé 30/11/2026 03:34:40 | partie 12/14 | * = provisoire
+SNOW CHASE relevé 30/11/2026 03:41:29 | partie 12/14 | * = provisoire
 ImpressionCVR [None par AcquisitionSource] Search=0.33 | ContinueToPlay=0.03 | HomeRecommendation=0.03 | Others=0 | Moments=0
 ImpressionCVR [None par AgeGroupV2] Age21OrOver=0.04 | Age18AndOverToUnder21=0.03 | Age16AndOverToUnder18=0.03 | AgeUnchecked=0
 ImpressionCVR [None par Platform] Tablet=0.05 | Phone=0.03 | Computer=0.02
@@ -130,7 +130,7 @@ EndToEndCVR [None par AcquisitionSource] HomeRecommendation=0.01 | ContinueToPla
 EndToEndCVR [None par AgeGroupV2] Age21OrOver=0.02 | Age16AndOverToUnder18=0 | Age18AndOverToUnder21=0 | AgeUnchecked=0
 EndToEndCVR [None par Platform] Tablet=0.02 | Phone=0.01 | Computer=0
 TotalSessionsEndedInBucket [None par SessionTimeBucket] 0=3 | 30=1 | 60=1 | 90=1 | 120=1 | 150=1 | 180=1 | 210=1 | 240=1 | 270=1 | 300=1 | 330=1 | 360=1
-SNOW CHASE relevé 30/11/2026 03:35:00 | partie 13/14 | * = provisoire
+SNOW CHASE relevé 30/11/2026 03:41:49 | partie 13/14 | * = provisoire
 PeakConcurrentPlayers [None par Platform] ERR 2001 Query is not available for Universe with id 10767392366
 PeakConcurrentPlayers [None par OperatingSystem] ERR 2001 Query is not available for Universe with id 10767392366
 SessionDurationSecondsP50 [None par Platform] ERR 2001 Query is not available for Universe with id 10767392366
@@ -141,7 +141,7 @@ ForwardD1Retention [OneDay par Platform] Phone=11-27=0 | Tablet=11-26=0 11-27=0 
 ForwardD1Retention [OneDay par AgeGroupV2] Age18AndOverToUnder21=11-25=0 11-26=0 | Age21OrOver=11-23=0 11-26=0 11-27=0
 ForwardD1Retention [OneDay par Country] BE=11-25=0 11-26=0 | CZ=11-26=0 11-27=0 | NL=11-26=0 11-27=0 | US=11-23=0 11-26=0 11-27=0
 ForwardD1Retention [OneDay par AcquisitionSource] SponsoredAds=11-27=0 | HomeRecommendation=11-26=0 11-27=0 | Others=11-23=0 11-25=0 11-26=0 11-27=0
-SNOW CHASE relevé 30/11/2026 03:35:21 | partie 14/14 | * = provisoire
+SNOW CHASE relevé 30/11/2026 03:42:10 | partie 14/14 | * = provisoire
 RFYPlayThroughRate [OneDay par AgeGroupV2] Age21OrOver=11-23=0 11-24=0 11-25=0 11-26=0 11-27=0.04 11-28=0 | Age16AndOverToUnder18=11-23=0 11-24=0 11-25=0 11-27=0 11-28=0 | Age18AndOverToUnder21=11-23=0 11-24=0 11-25=0 11-26=0 11-27=0 11-28=0
 RFYPlayThroughRate [OneDay par Gender] Unknown=11-23=0 11-24=0 11-25=0 11-27=0.08 11-28=0 | Female=11-23=0 11-24=0 11-25=0 11-26=0 11-27=0.03 11-28=0 | Male=11-23=0 11-24=0 11-25=0 11-26=0 11-27=0 11-28=0
 RFYDuration0To60 [OneDay par AgeGroupV2] Age21OrOver=11-27=0.5
