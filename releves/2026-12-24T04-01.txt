@@ -1,0 +1,148 @@
+SNOW CHASE relevé 24/12/2026 05:01:13 | partie 1/14 | * = provisoire
+DailyActiveUsers [OneDay] 12-11=3 12-13=1
+MonthlyActiveUsers [OneDay] 12-11=42 12-13=42
+Visits [OneDay] 12-11=4 12-13=1
+AverageSessionLengthMinutes [OneDay] 12-11=1.98 12-13=1.95
+AveragePlayTimeMinutesPerDAU [OneDay] ERR 2002 An unexpected error occurred.
+TotalPlayTimeHours [OneDay] 12-11=0.13 12-13=0.03
+DauMauStickiness [OneDay] ERR 2002 An unexpected error occurred.
+ForwardD1Retention [OneDay] 12-10=0 12-11=0 12-12=0 12-13=0
+ForwardD7Retention [OneDay] 12-11=0 12-13=0
+ForwardD30Retention [OneDay] aucune donnée
+SNOW CHASE relevé 24/12/2026 05:01:34 | partie 2/14 | * = provisoire
+UniqueUsersWithImpressions [OneDay] 12-10=15 12-11=113 12-12=32 12-13=29 12-14=21 12-15=23 12-16=19 12-17=19 12-18=26 12-19=23 12-20=19 12-21=17 12-22=17
+UniqueUsersWithClicks [OneDay] ERR 2002 An unexpected error occurred.
+UniqueUsersWithPlaySessions [OneDay] ERR 2002 An unexpected error occurred.
+QualifiedUniqueUsersWithPlaySessions [OneDay] ERR 2002 An unexpected error occurred.
+ImpressionCVR [OneDay] 12-10=0.07 12-11=0.04 12-12=0.06 12-13=0.03 12-14=0.05 12-15=0.04 12-16=0.05 12-17=0.05 12-18=0 12-19=0.04 12-20=0.05 12-21=0 12-22=0
+ClickCVR [OneDay] ERR 2002 An unexpected error occurred.
+EndToEndCVR [OneDay] 12-10=0 12-11=0.03 12-12=0 12-13=0.03 12-14=0 12-15=0 12-16=0 12-17=0 12-18=0 12-19=0 12-20=0 12-21=0 12-22=0
+QualifiedEndToEndCVR [OneDay] ERR 2002 An unexpected error occurred.
+RFYPlayThroughRate [OneDay] aucune donnée
+RFYDuration0To60 [OneDay] aucune donnée
+SNOW CHASE relevé 24/12/2026 05:01:54 | partie 3/14 | * = provisoire
+RFYDuration61To180 [OneDay] aucune donnée
+RFYD1Playtime [OneDay] ERR 2000 Exception was thrown by handler.
+RFYD2To7Playtime [OneDay] ERR 2000 Exception was thrown by handler.
+RFYD8To28Playtime [OneDay] ERR 2000 Exception was thrown by handler.
+RFYD2To7PlayDays [OneDay] ERR 2000 Exception was thrown by handler.
+RFYD1CoplayDays [OneDay] ERR 2000 Exception was thrown by handler.
+RFYD2To7CoplayDays [OneDay] ERR 2002 An unexpected error occurred.
+RFYD1QualifiedPlaySessions [OneDay] ERR 2002 An unexpected error occurred.
+RFYD1SpendDay [OneDay] ERR 2002 An unexpected error occurred.
+DailyRevenue [OneDay] ERR 2000 Exception was thrown by handler.
+SNOW CHASE relevé 24/12/2026 05:02:15 | partie 4/14 | * = provisoire
+PayingUsers [OneDay] ERR 2002 An unexpected error occurred.
+PayingUsersCVR [OneDay] ERR 2002 An unexpected error occurred.
+AverageRevenuePerUser [OneDay] ERR 2000 Exception was thrown by handler.
+ThumbnailImpressions [OneDay] ERR 2000 Exception was thrown by handler.
+ThumbnailQualifiedPTR [OneDay] ERR 2000 Exception was thrown by handler.
+ThumbnailQualifiedPlays [OneDay] ERR 2000 Exception was thrown by handler.
+ThumbnailAverageSessionLengthMinutes [OneDay] ERR 2000 Exception was thrown by handler.
+SessionDurationSecondsP10 [OneDay] ERR 2002 An unexpected error occurred.
+SessionDurationSecondsP50 [OneDay] ERR 2002 An unexpected error occurred.
+SessionDurationSecondsP90 [OneDay] ERR 2002 An unexpected error occurred.
+SNOW CHASE relevé 24/12/2026 05:02:35 | partie 5/14 | * = provisoire
+ClientCrashCount [OneDay] ERR 2001 Query is not available for Universe with id 10767392366
+ServerCrashCount [OneDay] ERR 2000 Exception was thrown by handler.
+UniqueUsersWithImpressions [OneDay par AcquisitionSource] ERR 2000 Exception was thrown by handler.
+UniqueUsersWithClicks [OneDay par AcquisitionSource] ERR 2002 An unexpected error occurred.
+UniqueUsersWithPlaySessions [OneDay par AcquisitionSource] ERR 2002 An unexpected error occurred.
+QualifiedUniqueUsersWithPlaySessions [OneDay par AcquisitionSource] ERR 2000 Exception was thrown by handler.
+PeakConcurrentPlayers [OneHour] ERR 2001 Query is not available for Universe with id 10767392366
+SessionDurationSecondsAvg [OneHour] ERR 2002 An unexpected error occurred.
+SessionDurationSecondsP50 [OneHour] ERR 2001 Query is not available for Universe with id 10767392366
+ClientCrashRate15m [OneHour] ERR 2001 Query is not available for Universe with id 10767392366
+SNOW CHASE relevé 24/12/2026 05:02:56 | partie 6/14 | * = provisoire
+ClientCrashCount [OneHour] ERR 2001 Query is not available for Universe with id 10767392366
+OomUnexpectedExits [OneHour] ERR 2001 Query is not available for Universe with id 10767392366
+ClientFpsAvg [OneHour] ERR 2001 Query is not available for Universe with id 10767392366
+ClientFpsP10 [OneHour] ERR 2001 Query is not available for Universe with id 10767392366
+ClientMemoryUsageAvg [OneHour] ERR 2001 Query is not available for Universe with id 10767392366
+ClientMemoryUsageP90 [OneHour] ERR 2001 Query is not available for Universe with id 10767392366
+ServerFrameRateAvg [OneHour] ERR 2001 Query is not available for Universe with id 10767392366
+ServerCrashCount [OneHour] aucune donnée
+DailyActiveUsers [None par Country] ERR 2002 An unexpected error occurred.
+DailyActiveUsers [None par AgeGroupV2] aucune donnée
+SNOW CHASE relevé 24/12/2026 05:03:17 | partie 7/14 | * = provisoire
+DailyActiveUsers [None par Gender] aucune donnée
+DailyActiveUsers [None par Platform] ERR 2002 An unexpected error occurred.
+DailyActiveUsers [None par OperatingSystem] aucune donnée
+DailyActiveUsers [None par Locale] aucune donnée
+DailyActiveUsers [None par AcquisitionSource] ERR 2002 Adaptive Concurrency Limits Enforced. The server is temporarily unavailable due to high load. Please retry later.
+DailyActiveUsers [None par IsNewUser] aucune donnée
+DailyActiveUsers [None par UserO18Eligibility] aucune donnée
+DailyActiveUsers [None par UserSegmentationEngagementLevel] aucune donnée
+DailyActiveUsers [None par UserSegmentationAccountAge] ERR 2002 An unexpected error occurred.
+DailyActiveUsers [None par UserSegmentationPayerStatus] aucune donnée
+SNOW CHASE relevé 24/12/2026 05:03:37 | partie 8/14 | * = provisoire
+Visits [None par Country] ERR 2002 An unexpected error occurred.
+Visits [None par Platform] aucune donnée
+Visits [None par AgeGroupV2] aucune donnée
+Visits [None par Gender] aucune donnée
+Visits [None par IsNewUser] aucune donnée
+AverageSessionLengthMinutes [None par AgeGroupV2] aucune donnée
+AverageSessionLengthMinutes [None par Platform] aucune donnée
+AverageSessionLengthMinutes [None par Country] aucune donnée
+AverageSessionLengthMinutes [None par IsNewUser] aucune donnée
+AverageSessionLengthMinutes [None par Gender] aucune donnée
+SNOW CHASE relevé 24/12/2026 05:03:58 | partie 9/14 | * = provisoire
+AverageSessionLengthMinutes [None par OperatingSystem] ERR 2002 An unexpected error occurred.
+AverageSessionLengthMinutes [None par Locale] aucune donnée
+AveragePlayTimeMinutesPerDAU [None par AgeGroupV2] aucune donnée
+AveragePlayTimeMinutesPerDAU [None par Platform] aucune donnée
+AveragePlayTimeMinutesPerDAU [None par Country] aucune donnée
+AveragePlayTimeMinutesPerDAU [None par IsNewUser] aucune donnée
+TotalPlayTimeHours [None par Country] aucune donnée
+TotalPlayTimeHours [None par Platform] aucune donnée
+TotalPlayTimeHours [None par AgeGroupV2] aucune donnée
+UniqueUsersWithImpressions [None par AcquisitionSource] ERR 2002 An unexpected error occurred.
+SNOW CHASE relevé 24/12/2026 05:04:19 | partie 10/14 | * = provisoire
+UniqueUsersWithImpressions [None par AgeGroupV2] Age21OrOver=60 | Age18AndOverToUnder21=21 | Age16AndOverToUnder18=10 | Age13AndOverToUnder16=2
+UniqueUsersWithImpressions [None par Gender] Male=55 | Female=27 | Unknown=11
+UniqueUsersWithImpressions [None par Platform] Phone=51 | Computer=24 | Tablet=20
+UniqueUsersWithImpressions [None par OperatingSystem] ERR 2002 An unexpected error occurred.
+UniqueUsersWithImpressions [None par IsNewUser] ERR 2002 An unexpected error occurred.
+UniqueUsersWithClicks [None par AcquisitionSource] Search=1 | Others=1 | ContinueToPlay=1 | Moments=0
+UniqueUsersWithClicks [None par AgeGroupV2] Age21OrOver=3
+UniqueUsersWithClicks [None par Gender] Unknown=1 | Male=1 | Female=1
+UniqueUsersWithClicks [None par Platform] Phone=1 | Tablet=1 | Computer=1
+UniqueUsersWithPlaySessions [None par AcquisitionSource] ERR 2002 An unexpected error occurred.
+SNOW CHASE relevé 24/12/2026 05:04:40 | partie 11/14 | * = provisoire
+UniqueUsersWithPlaySessions [None par AgeGroupV2] aucune donnée
+UniqueUsersWithPlaySessions [None par Gender] ERR 2002 An unexpected error occurred.
+UniqueUsersWithPlaySessions [None par Platform] Phone=0 | Tablet=0 | Computer=0
+UniqueUsersWithPlaySessions [None par OperatingSystem] aucune donnée
+UniqueUsersWithPlaySessions [None par IsNewUser] Returning=0 | New=0
+UniqueUsersWithPlaySessions [None par FunnelSource] RAQI_RESERVED_DIMENSION_VALUES_UNKNOWN=0
+QualifiedUniqueUsersWithPlaySessions [None par AcquisitionSource] ERR 2002 An unexpected error occurred.
+QualifiedUniqueUsersWithPlaySessions [None par AgeGroupV2] aucune donnée
+QualifiedUniqueUsersWithPlaySessions [None par Platform] Phone=0 | Tablet=0 | Computer=0
+QualifiedUniqueUsersWithPlaySessions [None par FunnelSource] RAQI_RESERVED_DIMENSION_VALUES_UNKNOWN=0
+SNOW CHASE relevé 24/12/2026 05:05:01 | partie 12/14 | * = provisoire
+ImpressionCVR [None par AcquisitionSource] Others=0.09 | Search=0.08 | ContinueToPlay=0.02 | Moments=0
+ImpressionCVR [None par AgeGroupV2] Age21OrOver=0.05 | Age13AndOverToUnder16=0 | Age16AndOverToUnder18=0 | Age18AndOverToUnder21=0
+ImpressionCVR [None par Platform] Tablet=0.05 | Computer=0.04 | Phone=0.02
+ClickCVR [None par AcquisitionSource] Search=0 | Others=0 | ContinueToPlay=0
+ClickCVR [None par AgeGroupV2] Age21OrOver=0
+ClickCVR [None par Platform] Phone=0 | Tablet=0 | Computer=0
+EndToEndCVR [None par AcquisitionSource] Search=0 | Others=0 | ContinueToPlay=0 | Moments=0
+EndToEndCVR [None par AgeGroupV2] Age13AndOverToUnder16=0 | Age16AndOverToUnder18=0 | Age18AndOverToUnder21=0 | Age21OrOver=0
+EndToEndCVR [None par Platform] Phone=0 | Tablet=0 | Computer=0
+TotalSessionsEndedInBucket [None par SessionTimeBucket] aucune donnée
+SNOW CHASE relevé 24/12/2026 05:05:22 | partie 13/14 | * = provisoire
+PeakConcurrentPlayers [None par Platform] ERR 2001 Query is not available for Universe with id 10767392366
+PeakConcurrentPlayers [None par OperatingSystem] ERR 2001 Query is not available for Universe with id 10767392366
+SessionDurationSecondsP50 [None par Platform] ERR 2001 Query is not available for Universe with id 10767392366
+SessionDurationSecondsP50 [None par OperatingSystem] ERR 2001 Query is not available for Universe with id 10767392366
+ThumbnailImpressions [None par ThumbnailAsset] aucune donnée
+ThumbnailQualifiedPTR [None par ThumbnailAsset] aucune donnée
+ForwardD1Retention [OneDay par Platform] aucune donnée
+ForwardD1Retention [OneDay par AgeGroupV2] aucune donnée
+ForwardD1Retention [OneDay par Country] aucune donnée
+ForwardD1Retention [OneDay par AcquisitionSource] aucune donnée
+SNOW CHASE relevé 24/12/2026 05:05:42 | partie 14/14 | * = provisoire
+RFYPlayThroughRate [OneDay par AgeGroupV2] aucune donnée
+RFYPlayThroughRate [OneDay par Gender] aucune donnée
+RFYDuration0To60 [OneDay par AgeGroupV2] aucune donnée
+RFYDuration0To60 [OneDay par Gender] aucune donnée
